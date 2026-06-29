@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>How to work</h1>
+    <p id="para"></p>
+    <p id="about"></p>
+    <button onclick="changebg()">Changed Background</button> 
+     <form
+      onsubmit="
+        calculatePercentage();
+        return false; 
+      "
+    > 
+      <input
+        type="number"
+        name="ObtMarks"
+        id="ObtMarks"
+        placeholder="Enter  your ObtMarks"
+      />
+      <input
+        type="number"
+        name="TotalMarks"
+        id="TotalMarks"
+        placeholder="Enter  your TotalMarks"
+      />
+      <button type="submit">Calculate</button>
+    </form>
+     <div id="result"></div>
+<form
+      onsubmit="
+        calculateBMI();
+        return false;
+      "
+    >
+      <label>Weight (kg):</label>
+      <input
+
+        type="number"
+        name="weight"
+        id="weight"
+        placeholder="Enter weight in kg"
+    
+      />
+
+      <label>Height (m):</label>
+      <input
+        type="number"
+        name="height"
+        id="height"
+        placeholder="Enter height in m"
+      
+      />
+
+      <button type="submit">Calculate BMI</button>
+    </form> 
+    <div id="result"></div>  
+    
+    <script src="/index.js"></script>
+  </body>
+</html>
